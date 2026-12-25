@@ -132,6 +132,8 @@ are on http://localhost:8080, the API reference at http://localhost:8080/api/doc
 | `PORT` | `8080` | HTTP port |
 | `UPTIME_PUBLIC_URL` | `http://localhost:8080` | The address people open, with `https://` behind your TLS proxy |
 | `OPENASY_PRODUCTS` | | The install's other OpenAsy products, for the product switcher. Give every product the same value |
+| `OPENASY_BACKUP_DIR` | `backups/` next to the database | Where the encrypted copies of the database go, one a day and one before each upgrade. Better on another disk; [how to restore one](https://github.com/openasy/auth#backups) |
+| `OPENASY_BACKUP_KEEP` | `7,4,12` | How many daily, weekly and monthly copies to keep, or `off` |
 | `UPTIME_INGEST_TOKEN` | | Lets runners fetch the checks and send results, and nothing else. An API token with the editor role works too |
 | `UPTIME_STATUS_TITLE` | `Status` | The title of the public status page |
 | `UPTIME_SECRETS_KEY_FILE` | `/run/secrets/openasy-kek` | 32-byte key-encryption key |
