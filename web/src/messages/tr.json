@@ -129,6 +129,22 @@
     "metricsHasEachCheck": "/metrics, Prometheus'unuzda uyarı kurabilmeniz için her kontrolün durumunu ve ne kadar eskidiğini verir."
   },
   "settingsPage": {
+    "account": {
+      "title": "Hesap",
+      "description": "Profiliniz, parolanız, iki adımlı doğrulama ve nerelerde oturum açık olduğu."
+    },
+    "members": {
+      "title": "Üyeler",
+      "description": "Kimler hangi rolle oturum açabilir. İzleyiciler her şeyi görür; düzenleyiciler ayrıca kontrolleri duraklatır ve sürdürür; yöneticiler ayrıca kontrol ekler, değiştirir ve siler, üyeleri ve token'ları yönetir."
+    },
+    "signin": {
+      "title": "Oturum açma",
+      "description": "OpenAsy Identity, Keycloak veya Microsoft Entra ID gibi, oturum açmakta kullanılabilen kimlik sağlayıcıları ve hangi gruplarının hangi rolü verdiği."
+    },
+    "tokens": {
+      "title": "API token'ları",
+      "description": "Betikler ve diğer ürünler için. Her token'ın tek bir rolü ve son kullanma tarihi vardır; gizli değer bir kez gösterilir."
+    },
     "adminsOnly": "Yalnızca yöneticiler",
     "askAnAdminOfThis": "Erişim için bu Uptime'ın bir yöneticisine başvurun.",
     "signOut": "Çıkış yap"
